@@ -1,0 +1,571 @@
+commit f6611b618b1f4523e8e78eaf1c897c402ebd3a48
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Sat Dec 12 19:57:52 2026 +0000
+
+    Revise credits and add image sources
+    
+    Updated credits section to include sources and clarifications.
+
+ README.md | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+commit d72d4687c09003c079fa2c1661e3a0b3fab1667f
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Sat Dec 12 19:04:38 2026 +0000
+
+    gave sludge title capitalisation ok this is actually the last change
+
+ README.md | 2 +-
+ conf.lua  | 3 ++-
+ 2 files changed, 3 insertions(+), 2 deletions(-)
+
+commit 5368a01383569e1003a658fc6b9612c12abfd792
+Merge: 32b3322 4019bab
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Sat Dec 12 18:22:03 2026 +0000
+
+    Merge branch 'main' of https://github.com/mobafe/Sludge
+
+commit 32b3322c3642724044e112ec013637e4e9a96d51
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Sat Dec 12 18:21:51 2026 +0000
+
+    added victory music (final change tolally!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+ assets/Disco con Tutti.mp3 | Bin 0 -> 9456279 bytes
+ main.lua                   |   5 +++--
+ 2 files changed, 3 insertions(+), 2 deletions(-)
+
+commit 4019babe8409dfd7dcdf940cca6c6b0c935509bc
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Sat Dec 12 18:09:31 2026 +0000
+
+    Refactor credits section in README.md
+    
+    Updated credits section formatting and content.
+
+ README.md | 59 +++++++++++++++++++++++++++++++++++------------------------
+ 1 file changed, 35 insertions(+), 24 deletions(-)
+
+commit ae6eabe16e4a0df88aef7e466e120532cabb1b57
+Merge: 3e5423f eef497c
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Sat Dec 12 18:08:39 2026 +0000
+
+    Merge branch 'main' of https://github.com/mobafe/Sludge
+
+commit 3e5423f0b86204f758a91cd574a7c6867e246e2a
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Sat Dec 12 17:49:29 2026 +0000
+
+    changed rocket to come from either side
+    
+    changed
+
+ events.lua | 32 ++++++++++++++++++++++----------
+ 1 file changed, 22 insertions(+), 10 deletions(-)
+
+commit eef497c8a80c6770909191c216a79c376f5cbc9f
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Sat Dec 12 13:54:48 2026 +0000
+
+    updated README with Orange Blob image source
+    
+    added source credit for Orange Blob image used in various screens.
+
+ README.md | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 5b9400026cd7df8f7f692f430dcf212dc151aef4
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Sat Dec 12 13:19:50 2026 +0000
+
+    update image and sprite sourcing information
+    
+    added credit for explosion animation sourced from the Pyromania stock explosion library.
+
+ README.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 1902b7d4e28821aaa134330578514ae0d004952b
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Sat Dec 12 13:10:31 2026 +0000
+
+    Added README for game
+    
+    added README for the  game, including game description, controls, file explanations, tutorials, credits, and resources used.
+
+ README.md | 111 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 111 insertions(+)
+
+commit bad70aa89792be2c06d88e5b508b1c3793b47db7
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Sat Dec 12 09:10:38 2026 +0000
+
+    ok i wasnt done.. fogot to add full screen (i had to watch tutorial for this)
+
+ events.lua        |  9 +++++----
+ level_display.lua |  3 ++-
+ main.lua          | 44 +++++++++++++++++++++++++++++++++++---------
+ title_screen.lua  |  3 ++-
+ viewport.lua      |  6 ++++++
+ 5 files changed, 50 insertions(+), 15 deletions(-)
+
+commit 2317eea14dd5e91e1765cfd67414dbab73e92285
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Sat Dec 12 08:23:39 2026 +0000
+
+    ok i wasnt done.. i forgot to add a victory screan bwaahhhh ok now im done
+
+ assets/victory.png   | Bin 0 -> 318015 bytes
+ assets/yay.mp3       | Bin 0 -> 60186 bytes
+ main.lua             |  41 ++++++++++++++++++++++++++++++++++++++---
+ variable_manager.lua |  16 ++++++++++++++--
+ 4 files changed, 52 insertions(+), 5 deletions(-)
+
+commit fb228b8986dcf915e9d83835d913a251b2923ac4
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Fri Dec 11 21:12:10 2026 +0000
+
+    added dash i forgot...ok NOW IM DONE!!!!!!!!!!!!!!!!!!!!!!!!!
+
+ main.lua | 81 +++++++++++++++++++++++++++++++++++++++++++++++++++-------------
+ 1 file changed, 65 insertions(+), 16 deletions(-)
+
+commit aa47f5222a71d369e328eead54187f817c84ccc3
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Fri Dec 11 20:57:53 2026 +0000
+
+    aadded a medkit and death screen. IM DONE!!!!
+
+ assets/Ossuary 1 - A Beginning.mp3 | Bin 0 -> 6020064 bytes
+ assets/heal.mp3                    | Bin 0 -> 104448 bytes
+ assets/medkit.png                  | Bin 0 -> 662 bytes
+ assets/youdied.png                 | Bin 0 -> 96698 bytes
+ main.lua                           |  53 ++++++++++++++++++++
+ medkit.lua                         |  99 +++++++++++++++++++++++++++++++++++++
+ 6 files changed, 152 insertions(+)
+
+commit e1af78160cfa9dc6c465f0828d2af7d1cdcacdc0
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Fri Dec 11 20:25:08 2026 +0000
+
+    Made my final configourations for the music.
+
+ assets/Cyborg Ninja.mp3       | Bin 0 -> 5764236 bytes
+ assets/Go Cart - Loop Mix.mp3 | Bin 0 -> 3343808 bytes
+ assets/Ropocalypse 2.mp3      | Bin 0 -> 4286088 bytes
+ assets/Space Fighter Loop.mp3 | Bin 0 -> 4048896 bytes
+ variable_manager.lua          |  16 ++++++++++++----
+ 5 files changed, 12 insertions(+), 4 deletions(-)
+
+commit aaad6d51793409cfd029aa7d511cfffae9c197bb
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Fri Dec 11 19:43:19 2026 +0000
+
+    added potion and lightning stuff + level changes
+    
+    added potions that spin around and go away
+    added lightning from the top with warnings and sounds
+    events now happen by themself and more unlock as u level up
+    made events happen faster and overlap later on
+    changed the orb goals and how many can spawn
+    took out the debug keys
+
+ events.lua           | 171 +++++++++++++++++++++++++++++++++++++++++++++++++++
+ main.lua             |  31 ----------
+ orbs.lua             |  19 +++++-
+ variable_manager.lua |   8 +--
+ 4 files changed, 192 insertions(+), 37 deletions(-)
+
+commit 2d6844d0b09f492936c94237dad12399e4ef7892
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Fri Dec 11 18:31:35 2026 +0000
+
+    added new event, "lightning"
+
+ events.lua | 192 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ main.lua   |   5 ++
+ 2 files changed, 197 insertions(+)
+
+commit f77554e9bce147874715450a64ba9254109f135e
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Fri Dec 11 17:40:14 2026 +0000
+
+    added new event potion
+    
+    this addition was quite easy
+
+ assets/lightning.png        | Bin 0 -> 37373 bytes
+ assets/lightningwarning.png | Bin 0 -> 44016 bytes
+ assets/magic.mp3            | Bin 0 -> 35944 bytes
+ assets/potion.png           | Bin 0 -> 740 bytes
+ assets/thunder.wav          | Bin 0 -> 321548 bytes
+ events.lua                  | 139 +++++++++++++++++++++++++++++++++++++++++++-
+ main.lua                    |   5 ++
+ 7 files changed, 143 insertions(+), 1 deletion(-)
+
+commit 70fb312e8a8020a09b267022f5605cb3c8252a02
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Fri Dec 11 16:26:49 2026 +0000
+
+    Added another event, "spear"
+    
+    Used tutorial for this.. I forgot how to do the image scan thing
+
+ assets/slice.wav        | Bin 0 -> 220192 bytes
+ assets/spear.png        | Bin 0 -> 46077 bytes
+ assets/spearwarning.png | Bin 0 -> 38743 bytes
+ events.lua              | 174 +++++++++++++++++++++++++++++++++++++++++++++++-
+ main.lua                |   4 ++
+ 5 files changed, 177 insertions(+), 1 deletion(-)
+
+commit 39efa09460a2660fd2d18811202a66bc03577f82
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Fri Dec 11 07:01:17 2026 +0000
+
+    added logo
+    
+    this one was a nice break addition compared to how hard other stuffwas
+
+ conf.lua | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit ec242e7f24d78f3f34668450c933cb7db0c97801
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Fri Dec 11 06:55:04 2026 +0000
+
+    added bomb event
+    
+    added the bomb warning and beep, made the bomb smaller, and gave it gravity so it speeds up as it falls. fixed the explosion frames (they were gifs pretending to be pngs), made the animation crisp, and added the explosion sound. also fixed the camera thing and made the bomb + blast check blob’s hitbox. buckle up, boom time
+
+ assets/explosion.wav            | Bin 0 -> 368718 bytes
+ assets/explosionwarnning.png    | Bin 0 -> 15444 bytes
+ assets/fall.wav                 | Bin 0 -> 62622 bytes
+ assets/frame_00_delay-0.08s.gif | Bin 258 -> 0 bytes
+ assets/frame_00_delay-0.08s.png | Bin 0 -> 420 bytes
+ assets/frame_01_delay-0.08s.gif | Bin 565 -> 0 bytes
+ assets/frame_01_delay-0.08s.png | Bin 0 -> 1081 bytes
+ assets/frame_02_delay-0.08s.gif | Bin 846 -> 0 bytes
+ assets/frame_02_delay-0.08s.png | Bin 0 -> 1713 bytes
+ assets/frame_03_delay-0.08s.gif | Bin 1035 -> 0 bytes
+ assets/frame_03_delay-0.08s.png | Bin 0 -> 2084 bytes
+ assets/frame_04_delay-0.08s.gif | Bin 1120 -> 0 bytes
+ assets/frame_04_delay-0.08s.png | Bin 0 -> 2345 bytes
+ assets/frame_05_delay-0.08s.gif | Bin 1190 -> 0 bytes
+ assets/frame_05_delay-0.08s.png | Bin 0 -> 2535 bytes
+ assets/frame_06_delay-0.08s.gif | Bin 1266 -> 0 bytes
+ assets/frame_06_delay-0.08s.png | Bin 0 -> 2640 bytes
+ assets/frame_07_delay-0.08s.gif | Bin 1325 -> 0 bytes
+ assets/frame_07_delay-0.08s.png | Bin 0 -> 2764 bytes
+ assets/frame_08_delay-0.08s.gif | Bin 1339 -> 0 bytes
+ assets/frame_08_delay-0.08s.png | Bin 0 -> 2770 bytes
+ assets/frame_09_delay-0.08s.gif | Bin 1325 -> 0 bytes
+ assets/frame_09_delay-0.08s.png | Bin 0 -> 2712 bytes
+ assets/frame_10_delay-0.08s.gif | Bin 1236 -> 0 bytes
+ assets/frame_10_delay-0.08s.png | Bin 0 -> 2491 bytes
+ assets/frame_11_delay-0.08s.gif | Bin 1142 -> 0 bytes
+ assets/frame_11_delay-0.08s.png | Bin 0 -> 2305 bytes
+ assets/frame_12_delay-0.08s.gif | Bin 964 -> 0 bytes
+ assets/frame_12_delay-0.08s.png | Bin 0 -> 1854 bytes
+ assets/frame_13_delay-0.08s.gif | Bin 756 -> 0 bytes
+ assets/frame_13_delay-0.08s.png | Bin 0 -> 1511 bytes
+ assets/frame_14_delay-0.08s.gif | Bin 404 -> 0 bytes
+ assets/frame_14_delay-0.08s.png | Bin 0 -> 695 bytes
+ assets/frame_15_delay-0.08s.gif | Bin 198 -> 0 bytes
+ assets/frame_15_delay-0.08s.png | Bin 0 -> 264 bytes
+ assets/frame_16_delay-0.08s.gif | Bin 146 -> 0 bytes
+ assets/frame_16_delay-0.08s.png | Bin 0 -> 130 bytes
+ events.lua                      | 184 +++++++++++++++++++++++++++++++++++++++-
+ main.lua                        |   8 +-
+ 39 files changed, 190 insertions(+), 2 deletions(-)
+
+commit eab0e49d3d295e0a34e11a8bbfa9d75581c5aa59
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Fri Dec 11 01:17:26 2026 +0000
+
+    Added fireball and tentacle events, improved blob collisions
+    
+    oh sorry i havent committed in a bit, i got super locked in coding and forgot time existed lol. anyways buckle up, heres what i did:
+    added a fireball event that pops in somewhere safe, then spits out four lil fireballs. they hurt blob and play sounds.
+    added the tentacle event with a warning, beep, and a smooth pop-up-and-down thing. it comes from the bottom of the map and hurts blob if it actually touches.
+    made blob’s hitbox work for walls, orbs, rockets, fireballs, and the tentacle, and made movement less likely to clip through walls.
+    fixed the hearts HUD crash and got the five hearts working again.
+
+ assets/bomb.png             | Bin 0 -> 232822 bytes
+ assets/bubbles.wav          | Bin 0 -> 190556 bytes
+ assets/tentacle warning.png | Bin 0 -> 39828 bytes
+ assets/tentacle.png         | Bin 0 -> 39559 bytes
+ events.lua                  | 150 +++++++++++++++++++++++++++++++++++++++++++-
+ main.lua                    |  33 ++++++++--
+ map.lua                     |  64 +++++++++++++++++--
+ 7 files changed, 234 insertions(+), 13 deletions(-)
+
+commit 232f7f70a401bf6008df3ad01b8bc0d0806a00c3
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Fri Dec 11 00:21:07 2026 +0000
+
+    added fireballs, configured love2d and i also added assets, etc
+
+ .vscode/extensions.json |   5 ++
+ .vscode/settings.json   |   7 +++
+ assets/fireball.png     | Bin 0 -> 630 bytes
+ assets/firewhoosh.wav   | Bin 0 -> 716328 bytes
+ assets/squirt.wav       | Bin 0 -> 550344 bytes
+ events.lua              | 142 ++++++++++++++++++++++++++++++++++++++++++++++--
+ main.lua                |   7 ++-
+ variable_manager.lua    |  15 ++---
+ 8 files changed, 164 insertions(+), 12 deletions(-)
+
+commit 857dadc6da899d2887b506b89eac850d1f6c2541
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Thu Dec 10 23:38:22 2026 +0000
+
+    added blob hitbox
+    
+    basically, blobhitbox.png is the same size as blob, but its filled in part is smaller. map.lua treats that filled in part like blob’s invisible body, so the game uses it for wall, orb, and rocket collisions
+
+ assets/blobhitbox.png | Bin 0 -> 297 bytes
+ events.lua            |   7 +++---
+ main.lua              |   4 ++--
+ map.lua               |  61 ++++++++++++++++++++++++++++++++++++++++++++++++++
+ orbs.lua              |   6 +----
+ 5 files changed, 67 insertions(+), 11 deletions(-)
+
+commit dacb9d93ef78c9308694343d685d302d45f64bfb
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Thu Dec 10 23:27:38 2026 +0000
+
+    added health and heart system
+
+ events.lua           | 14 +++++++++++++-
+ main.lua             |  7 +++++++
+ orb_bar.lua          | 21 +++++++++++++++++++++
+ variable_manager.lua |  6 ++++--
+ 4 files changed, 45 insertions(+), 3 deletions(-)
+
+commit 175d3218fc4a58ad2dbd74fabfe9eebbec5155bb
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Thu Dec 10 23:05:43 2026 +0000
+
+    added rocket code
+    
+    this took ages.
+
+ assets/beepbeepbeeep.mp3 | Bin 0 -> 56006 bytes
+ assets/heart1.png        | Bin 0 -> 677 bytes
+ assets/heart2.png        | Bin 0 -> 683 bytes
+ assets/hit.mp3           | Bin 0 -> 14210 bytes
+ assets/launch.mp3        | Bin 0 -> 96966 bytes
+ events.lua               | 150 +++++++++++++++++++++++++++++++++++++++++++++++
+ main.lua                 |   9 +++
+ variable_manager.lua     |   2 +
+ 8 files changed, 161 insertions(+)
+
+commit 58f48c7b0c832671c0ac38d225d050575bbd7004
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Thu Dec 10 22:25:20 2026 +0000
+
+    added more assets...
+
+ assets/explosion_e01.wav        | Bin 0 -> 368718 bytes
+ assets/frame_00_delay-0.08s.gif | Bin 0 -> 258 bytes
+ assets/frame_01_delay-0.08s.gif | Bin 0 -> 565 bytes
+ assets/frame_02_delay-0.08s.gif | Bin 0 -> 846 bytes
+ assets/frame_03_delay-0.08s.gif | Bin 0 -> 1035 bytes
+ assets/frame_04_delay-0.08s.gif | Bin 0 -> 1120 bytes
+ assets/frame_05_delay-0.08s.gif | Bin 0 -> 1190 bytes
+ assets/frame_06_delay-0.08s.gif | Bin 0 -> 1266 bytes
+ assets/frame_07_delay-0.08s.gif | Bin 0 -> 1325 bytes
+ assets/frame_08_delay-0.08s.gif | Bin 0 -> 1339 bytes
+ assets/frame_09_delay-0.08s.gif | Bin 0 -> 1325 bytes
+ assets/frame_10_delay-0.08s.gif | Bin 0 -> 1236 bytes
+ assets/frame_11_delay-0.08s.gif | Bin 0 -> 1142 bytes
+ assets/frame_12_delay-0.08s.gif | Bin 0 -> 964 bytes
+ assets/frame_13_delay-0.08s.gif | Bin 0 -> 756 bytes
+ assets/frame_14_delay-0.08s.gif | Bin 0 -> 404 bytes
+ assets/frame_15_delay-0.08s.gif | Bin 0 -> 198 bytes
+ assets/frame_16_delay-0.08s.gif | Bin 0 -> 146 bytes
+ assets/line.png                 | Bin 0 -> 16114 bytes
+ assets/rocket.png               | Bin 0 -> 65454 bytes
+ 20 files changed, 0 insertions(+), 0 deletions(-)
+
+commit c9ce0625876140a13ba5cafd861c60a1fb65074e
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Thu Dec 10 22:04:27 2026 +0000
+
+    fixed music bug
+    
+    It only picked the song when u pressed enter, then forgot to check the level again. so the old song just kept playing now it checks while u play and fades to the song for that level. fdixed now tho!!!!
+
+ orbs.lua             |  4 ++--
+ title_screen.lua     | 50 +++++++++++++++++++++++++++++++++++---------------
+ variable_manager.lua | 11 ++++++-----
+ 3 files changed, 43 insertions(+), 22 deletions(-)
+
+commit b92a02e2a84e75ce40c6b70012da82b13ef1e81c
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Thu Dec 10 21:50:18 2026 +0000
+
+    added level changing text in top right
+
+ assets/Pixelland.mp3 | Bin 0 -> 7483713 bytes
+ level_display.lua    |  56 +++++++++++++++++++++++++++++++++++++++++++++++++++
+ main.lua             |   3 +++
+ variable_manager.lua |   6 ++++--
+ 4 files changed, 63 insertions(+), 2 deletions(-)
+
+commit 40e66e4da1bb37dfa0bc960d2fcf30efddf9631b
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Thu Dec 10 18:55:50 2026 +0000
+
+    added level titles
+
+ assets/crankedtoeleven.png | Bin 0 -> 41485 bytes
+ assets/leveleight.png      | Bin 0 -> 39058 bytes
+ assets/levelfive.png       | Bin 0 -> 38980 bytes
+ assets/levelfour.png       | Bin 0 -> 39184 bytes
+ assets/levelnine.png       | Bin 0 -> 39126 bytes
+ assets/levelone.png        | Bin 0 -> 38536 bytes
+ assets/levelseven.png      | Bin 0 -> 39156 bytes
+ assets/levelsix.png        | Bin 0 -> 39317 bytes
+ assets/levelten.png        | Bin 0 -> 38559 bytes
+ assets/levelthree.png      | Bin 0 -> 37748 bytes
+ assets/leveltwo.png        | Bin 0 -> 38746 bytes
+ 11 files changed, 0 insertions(+), 0 deletions(-)
+
+commit c2e54c63529cfb1899d9a76b4baa08b7df10c901
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Thu Dec 10 17:38:48 2026 +0000
+
+    added fading music
+
+ main.lua             |  17 ++++++++
+ title_screen.lua     | 110 +++++++++++++++++++++++++++++++++++++++++++++++++++
+ variable_manager.lua |  14 +++++++
+ 3 files changed, 141 insertions(+)
+
+commit 732f5e0757e97a1af7beb00077555c3cc35c2c5c
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Thu Dec 10 06:54:59 2026 +0000
+
+    Chnaged level goals
+
+ variable_manager.lua | 7 ++++---
+ 1 file changed, 4 insertions(+), 3 deletions(-)
+
+commit 938e576a5b2a38ede1ac4111bc222c5ad949dd95
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Thu Dec 10 06:43:15 2026 +0000
+
+    added orb bar using a simle image scissoring technique
+    
+    i admit i had to use a tutorial for this.. also added orbs.lua as i forgot to commit it along with my last commit, oops!
+
+ main.lua    |   3 +
+ orb_bar.lua |  84 +++++++++++++++++++++++++++
+ orbs.lua    | 187 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 3 files changed, 274 insertions(+)
+
+commit 7d1a7bcaf13c62a055b1fb67068650272d64d8df
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Thu Dec 10 06:13:01 2026 +0000
+
+    Added orbs, map loading, orb variables, etc
+    
+    ok so map.lua is the map manager thing. it loads the grass, overlay, and invisible bonk-map, checks where blob can walk and where orbs can spawn, then draws the grass and scenery in the right order. the camera offsets make it all scroll when blob moves. pretty much it keeps the map from being a confusing mess lol. i also added a thingy where theres different leevle and the higher the level, the more orbs. i also made variable_manager.lua to keep track of the game numbers. it starts at level 1, and u need 5 orbs to level up, then 8, 12, 16, 20, and after that it adds 5 each time. when u get enough, it goes to the next level and resets that level’s orb count, but keeps the total. it also tells the orb code how many can be out at once. lol
+
+ assets/orb.png       | Bin 377 -> 604 bytes
+ main.lua             |   6 ++++++
+ map.lua              |  38 ++++++++++++++++++++++++++++++++++++--
+ variable_manager.lua |  32 ++++++++++++++++++++++++++++++++
+ 4 files changed, 74 insertions(+), 2 deletions(-)
+
+commit 6a83dbb7fba5bd155b2f0a9598f7a823aef265e4
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Thu Dec 10 00:10:36 2026 +0000
+
+    added map overla and hitbox
+
+ main.lua | 32 ++++++++++++++++--------------
+ map.lua  | 68 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 85 insertions(+), 15 deletions(-)
+
+commit da1e2c910f9900f2c554e5e53376a672da4c504c
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Wed Dec 9 23:52:15 2026 +0000
+
+    added camera scrolling for map
+
+ camera.lua | 20 ++++++++++++++++++++
+ main.lua   | 17 +++++++++++------
+ 2 files changed, 31 insertions(+), 6 deletions(-)
+
+commit 9fb4fd21372115f6372a3963d1587d9f108d87db
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Wed Dec 9 23:42:08 2026 +0000
+
+    added blob movement and bg
+
+ .vscode/tasks.json |  23 +++++++++++
+ conf.lua           |   7 ++++
+ main.lua           | 113 +++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 3 files changed, 143 insertions(+)
+
+commit 9f84596e47e6a87772ff77a2dc0289ffff1b9806
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Wed Dec 9 23:22:01 2026 +0000
+
+    Added my assets
+    
+    My computer and GitHub had a HUGE glitch and deleted my respoitory, and all my files off my computer, so im going to  reupload what i did. I only added these assets i started making since the jam started.
+
+ assets/Destiny Day.mp3           | Bin 0 -> 6147807 bytes
+ assets/Pookatori and Friends.mp3 | Bin 0 -> 7931762 bytes
+ assets/bar.png                   | Bin 0 -> 241773 bytes
+ assets/blob-sheet.png            | Bin 0 -> 1991 bytes
+ assets/blob1.png                 | Bin 0 -> 635 bytes
+ assets/blobs1.png                | Bin 0 -> 635 bytes
+ assets/blobs2.png                | Bin 0 -> 640 bytes
+ assets/blobs3.png                | Bin 0 -> 636 bytes
+ assets/blobs4.png                | Bin 0 -> 595 bytes
+ assets/blobs5.png                | Bin 0 -> 545 bytes
+ assets/blobs6.png                | Bin 0 -> 548 bytes
+ assets/frame_00_delay-0.06s.gif  | Bin 0 -> 34830 bytes
+ assets/frame_02_delay-0.06s.gif  | Bin 0 -> 33559 bytes
+ assets/frame_03_delay-0.06s.gif  | Bin 0 -> 33582 bytes
+ assets/frame_04_delay-0.06s.gif  | Bin 0 -> 34042 bytes
+ assets/frame_05_delay-0.06s.gif  | Bin 0 -> 33929 bytes
+ assets/frame_06_delay-0.06s.gif  | Bin 0 -> 34583 bytes
+ assets/frame_07_delay-0.06s.gif  | Bin 0 -> 35471 bytes
+ assets/frame_08_delay-0.06s.gif  | Bin 0 -> 35452 bytes
+ assets/frame_09_delay-0.06s.gif  | Bin 0 -> 34946 bytes
+ assets/frame_10_delay-0.06s.gif  | Bin 0 -> 34306 bytes
+ assets/frame_11_delay-0.06s.gif  | Bin 0 -> 34534 bytes
+ assets/frame_12_delay-0.06s.gif  | Bin 0 -> 34611 bytes
+ assets/frame_13_delay-0.06s.gif  | Bin 0 -> 34095 bytes
+ assets/frame_14_delay-0.06s.gif  | Bin 0 -> 33721 bytes
+ assets/frame_15_delay-0.06s.gif  | Bin 0 -> 34745 bytes
+ assets/logo.png                  | Bin 0 -> 339482 bytes
+ assets/map.png                   | Bin 0 -> 4291536 bytes
+ assets/map_hitbox.png            | Bin 0 -> 36259 bytes
+ assets/map_overlay.png           | Bin 0 -> 340887 bytes
+ assets/orb.png                   | Bin 0 -> 377 bytes
+ assets/orb_bar.png               | Bin 0 -> 96961 bytes
+ assets/orb_bar_title.png         | Bin 0 -> 5786 bytes
+ assets/pop.mp3                   | Bin 0 -> 23040 bytes
+ assets/press_enter.png           | Bin 0 -> 8361 bytes
+ assets/sludge.mp3                | Bin 0 -> 23040 bytes
+ assets/splashscreen.png          | Bin 0 -> 417403 bytes
+ assets/water.ogv                 | Bin 0 -> 49425 bytes
+ assets/water1.png                | Bin 0 -> 34528 bytes
+ 39 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 3c8db9cdd0bb603469820c09a62567754137245c
+Author: mobafe <mobafeayelabola@gmail.com>
+Date:   Wed Dec 9 22:29:17 2026 +0000
+
+    Initial commit
+
+ .gitattributes | 2 ++
+ 1 file changed, 2 insertions(+)
