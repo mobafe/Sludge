@@ -63,6 +63,8 @@ medkits also spawn once every minute so blob has a fighting chance while things 
   [My favourite animation trick: exponential smoothing](https://lisyarus.github.io/blog/posts/exponential-smoothing.html)
 * **Reading pixel alpha/brightness for custom hitboxes:**  
   [LÖVE Wiki — ImageData:getPixel](https://love2d.org/wiki/ImageData:getPixel)
+* **Image scissoring:**  
+  [LÖVE Wiki — love.graphics.setScissor](https://love2d.org/wiki/love.graphics.setScissor)  
 
 ---
 
