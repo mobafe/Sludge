@@ -66,7 +66,7 @@ medkits also spawn once every minute so blob has a fighting chance while things 
 * **Image scissoring:**  
   [LÖVE Wiki — love.graphics.setScissor](https://love2d.org/wiki/love.graphics.setScissor)
 * **All-round, general coding help:**  
-  [Love2D Full Course 2026 | Learn Lua Game Development from Beginner to Pro](https://www.youtube.com/watch?v=J8mKOQp1ukw)  
+  [Love2D Full Course 2026 | Learn Lua Game Development from Beginner to Pro](https://www.youtube.com/watch?v=J8mKOQp1ukw) and [LÖVE 2D Wiki](https://love2d.org/wiki/) 
 
 ---
 
